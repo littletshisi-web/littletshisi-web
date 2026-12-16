@@ -1,10 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" font-family="Consolas,Menlo,monospace" font-size="18">
-<style>.l{opacity:0;animation:a .4s forwards}@keyframes a{to{opacity:1}}</style>
-<rect width="900" height="250" rx="14" fill="#fff5f9" stroke="#f8c8dc" stroke-width="3"/>
-<circle cx="28" cy="24" r="7" fill="#ff5f57"/><circle cx="50" cy="24" r="7" fill="#febc2e"/><circle cx="72" cy="24" r="7" fill="#28c840"/>
-<text x="30" y="75" fill="#b83270" class="l">$ whoami</text>
-<text x="30" y="109" fill="#7a1f4b" class="l" style="animation-delay:.8s">Tshamano, full-stack software engineer</text>
-<text x="30" y="143" fill="#b83270" class="l" style="animation-delay:1.6s">$ cat stack.txt</text>
-<text x="30" y="177" fill="#7a1f4b" class="l" style="animation-delay:2.4s">React  Vite  Node.js  Express</text>
-<text x="30" y="211" fill="#7a1f4b" class="l" style="animation-delay:3.2s">Sequelize  MySQL</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 290" font-family="Consolas,Menlo,monospace" font-size="18">
+<style>.a{opacity:0;animation:f .5s forwards}@keyframes f{to{opacity:1}}</style>
+<rect x="2" y="2" width="896" height="286" rx="24" fill="#ffffff" stroke="#f8c8dc" stroke-width="4"/>
+<text x="36" y="52" fill="#b83270">mysql&gt; SELECT * FROM developers WHERE name = 'Tshamano';</text>
+<g class="a" style="animation-delay:.8s">
+<rect x="36" y="76" width="828" height="40" rx="8" fill="#f8c8dc"/>
+<g fill="#7a1f4b" font-weight="700"><text x="54" y="102">role</text><text x="420" y="102">frontend</text><text x="650" y="102">backend</text></g>
+</g>
+<g class="a" style="animation-delay:1.6s" fill="#7a1f4b">
+<text x="54" y="150">Full-Stack Software Engineer</text><text x="420" y="150">React, Vite</text><text x="650" y="150">Node.js, Express</text>
+<path d="M36 172H864" stroke="#f8c8dc" stroke-width="2"/>
+<text x="54" y="205">database</text><text x="420" y="205">MySQL, Sequelize</text>
+</g>
+<text class="a" style="animation-delay:2.4s" x="36" y="258" fill="#b83270">1 row in set. Ready to build.</text>
 </svg>
